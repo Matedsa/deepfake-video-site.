@@ -1,0 +1,97 @@
+!DOCTYPE html>
+ <html lang="es"> 
+ <head> 
+ <meta charset="UTF-8"> 
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página sobre la tecnología de deepfake y videos creados con inteligencia artificial.">
+   <title>DeepFake Video</title>
+    <link rel="stylesheet" href="styles.css">
+     </head>
+      <body> <!-- Encabezado -->
+       <header> 
+       <h1>DeepFake Videos</h1>
+        <p>Explora la tecnología detrás de los videos generados por inteligencia artificial.</p> 
+        </header> <!-- Sección de características --> <section id="features">
+         <h2>¿Qué puedes hacer con DeepFake?</h2>
+          <ul> 
+          <li>Intercambiar caras en videos y fotos.</li>
+           <li>Crear animaciones realistas a partir de imágenes estáticas.</li> 
+           <li>Generar videos de celebridades o personajes populares.</li> 
+           <li>Transformar escenas de películas con tu propio rostro.</li> 
+           </ul> </section> <!-- Videos de ejemplo --> <section id="videos"> 
+           <h2>Ejemplos de DeepFake</h2>
+            <div class="video-gallery"> 
+            <div class="video"> 
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+             <p>Video ejemplo 1</p> 
+             </div> 
+             <div class="video"> 
+             <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe> 
+             <p>Video ejemplo 2</p> 
+             </div> 
+             </div>
+              </section> <!-- Formulario de contacto --> <section id="contact"> 
+              <h2>Contacta con nosotros</h2>
+               <form action="#" method="POST"> 
+               <label for="name">Nombre:</label>
+                <input type="text" id="name" name="name" required> 
+                <label for="email">Correo electrónico:</label>
+                 <input type="email" id="email" name="email" required>
+                  <label for="message">Mensaje:</label> 
+                  <textarea id="message" name="message" required></textarea> 
+                  <button type="submit">Enviar</button> 
+                  </form>
+                  </section> <!-- Pie de página --> <footer>
+                   <p>&copy; 2025 DeepFake Video | Todos los derechos reservados</p> 
+                   <p>Síguenos en <a href="#">Twitter</a> | <a href="#">Facebook</a></p> 
+                   </footer>
+                    </body> 
+                    </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
